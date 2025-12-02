@@ -1,0 +1,23 @@
+p{
+	text-align: center;
+	font-weight: bold;
+	font-size: large;
+	color: darkgray;
+	padding: 20px;
+	background-color: whitesmoke;
+	border-radius: 4px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, .1);	
+}
+
+p:hover{
+	background-color: antiquewhite;
+}
+
+body{
+	background-color: lightgreen;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	
+}

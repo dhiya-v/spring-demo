@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Movie</title>
+	</head>
+	<body>
+		<h1>Gifted</h1>
+		<div>
+			<p>A child prodigy gets caught in a custody battle between the kindhearted uncle who raised her and the grandmother who wants to cultivate her genius.</p>
+			<div th:if="${!status}">
+			<p>	Please log in to read the full movie description.</p>
+			</div>
+			<div th:if="${status}">
+				<p>The film was released on April 7, 2017, by Fox Searchlight Pictures, and grossed $43 million worldwide. At the 23rd Critics' Choice Awards, Grace was nominated for Best Young Actor/Actress. The film received positive reviews from critics, who praised the performances of Evans and Grace, but noted its predictability. </p>	
+			</div>
+		</div>
+		
+	</body>
+</html>	

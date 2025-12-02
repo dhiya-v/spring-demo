@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Saved Successfully</title>
+
+</head>
+<body>
+
+<div class="box">
+    <h2 th:text="${message}"></h2>
+
+    <p><strong>Product ID:</strong> <span th:text="${id}"></span></p>
+    <p><strong>Description:</strong> <span th:text="${des}"></span></p>
+
+    <a href="/newproduct">Add Another Product</a>
+</div>
+
+</body>
+</html>

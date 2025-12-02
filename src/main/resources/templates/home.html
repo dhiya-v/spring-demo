@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Home</title>
+		
+		<body>
+			<div th:utext="${hello}"></div>
+			<h2 th:text ="${message}"></h2>
+			<div th:if ="${status}">
+				<p>Welcome back, student!</p>
+			</div>
+			<div th:if ="${!status}">
+				<p>Please log in to access the lessons</p>
+			</div>
+		</body>
+	</head>
+</html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Form</title>
+	</head>
+	<body>
+		<form th:action="@{/submit}" method="get">
+			<label for="name">Username: </label>
+			<input type="text" name="name" required>
+			<button type="submit">Submit</button>
+		</form>
+	</body>
+</html>

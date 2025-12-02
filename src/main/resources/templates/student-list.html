@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	    <title>Student List</title>
+	</head>
+	  <body>
+	    <h1>Studentt List:</h1>
+	    <table  cellpadding="10">
+			<tr>
+				<th>Roll no</th>
+				 <th>Name</th>
+				 <th>Marks</th>
+			</tr>
+			<tr th:each="p: ${students}">
+				<td th:text="${p.roll_no}"></td>
+				<td th:text="${p.name}"></td>
+				<td th:text="${p.mark}"></td>
+			</tr>
+		</table>
+	  </body>
+</html>
